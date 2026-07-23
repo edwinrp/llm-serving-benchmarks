@@ -17,7 +17,8 @@ Benchmarking LLM inference engines (vLLM vs SGLang) on a rented GPU, then deploy
 | `setup/` | Scripts to go from fresh GPU pod → serving endpoint |
 | `benchmarks/` | Benchmark sweep scripts |
 | `k8s/` | GKE deployment manifests (Week 3) |
-| `results/` | Raw benchmark output (JSON/CSV) + charts |
+| `results/` | Raw benchmark output (JSON/CSV) + charts, plus the [cost log](results/cost_log.md) |
+| `docs/notes/` | Knowledge base — the five core concepts, written up as I learn them |
 
 ## Results
 
